@@ -1,0 +1,80 @@
+<!doctype html><html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Methodology — PA Opioid Settlement Spending</title>
+<link rel="stylesheet" href="assets/style.css">
+</head><body><div class="wrap">
+<nav class="side">
+  <div class="brand">PA Opioid Settlement<br>Spending</div>
+  <h2>Documents</h2>
+  <a href="index.html">Index &amp; overview</a>
+  <a href="one-pager.html">One-pager</a>
+  <a href="findings.html">Full findings</a>
+  <a href="methodology.html">Methodology</a>
+  <a href="archive.html">Source archive</a>
+</nav>
+<main>
+<h1>Methodology</h1>
+<div class="doc-meta">
+  <span><b>Generated:</b> 2026-06-17</span>
+  <span><b>Version:</b> 1.0</span>
+  <span><b>Protocol:</b> Trustless Journalism (archive + SHA-256)</span>
+</div>
+
+<div class="toc"><b>Contents</b>
+<ul>
+<li><a href="#protocol">1. The Trustless Protocol</a></li>
+<li><a href="#sources">2. Sources and how they were pulled</a></li>
+<li><a href="#compute">3. How each number was computed</a></li>
+<li><a href="#tools">4. Tools and environment</a></li>
+<li><a href="#limits">5. Limits and known caveats</a></li>
+</ul></div>
+
+<h2 id="protocol">1. The Trustless Protocol</h2>
+<p>Three rules governed the work. Every external source was downloaded to disk and fixed with a SHA-256 hash before any figure was drawn from it, so a reader can re-hash the file and confirm it is the same bytes the finding rests on. No figure was asserted that did not trace to such a file. Anything inferred, ambiguous, or pending verification was tagged <code>[UNVERIFIED]</code> in place rather than smoothed over. The integrity manifest for all 129 artifacts is in <a href="archive.html">the archive</a>; URL provenance sits beside it in <code>PROVENANCE-data-spine.md</code> and <code>PROVENANCE-plays.md</code>.</p>
+
+<h2 id="sources">2. Sources and how they were pulled</h2>
+<table>
+<tr><th>Layer</th><th>Source</th><th>Method</th></tr>
+<tr><td>Program ledger (money out)</td><td>PA Opioid Trust dashboard, an ArcGIS Experience Builder app (<code>c35a8c32…</code>) backed by the SSRI <code>June25_County_ProgramList</code> and <code>June25_LE_ProgramList</code> FeatureServers</td><td>Read the experience config JSON to find the embedded dashboards, then paginated the FeatureServer <code>/query</code> endpoints (<code>where=1=1&amp;outFields=*</code>) to pull every program row.</td></tr>
+<tr><td>Distributions (money in)</td><td>Trust payment spreadsheets, Payments 3–5 (2023–2025)</td><td>Downloaded the published XLSX files; parsed county/subdivision totals by year.</td></tr>
+<tr><td>Nonprofit financials</td><td>ProPublica Nonprofit Explorer API</td><td>Resolved each recipient to an EIN; pulled latest 990 (revenue, expenses, officer comp).</td></tr>
+<tr><td>Federal awards</td><td>USASpending <code>spending_by_award</code> API</td><td>POST keyword query per recipient, grant award types (02–05), 2015–present.</td></tr>
+<tr><td>Litigation</td><td>CourtListener v4 search API</td><td>Full-text search per entity; case names and courts verified for the lead recipients.</td></tr>
+<tr><td>Overdose deaths (denominator)</td><td>PA Dept. of Health, Socrata dataset <code>azzc-q64m</code></td><td>Pulled the CSV directly; used 2023 (most recent finalized year); statewide 4,719.</td></tr>
+<tr><td>Campaign finance</td><td>PA Dept. of State Full Campaign Finance Export, 2022–2025</td><td>Bulk ZIPs (the cfreporting portal is methodology-blocked); searched the contribution files, joined FilerID to committee names.</td></tr>
+<tr><td>Rosters &amp; rejections</td><td>paopioidtrust.org, Spotlight PA, WESA, WHYY, Commonwealth Court</td><td>Archived web pages; trustee and county-official rosters; the four rejection appeals.</td></tr>
+</table>
+
+<h2 id="compute">3. How each number was computed</h2>
+<h3>Dollar base</h3>
+<p>The checkbook carries two money columns: <code>funds_spent</code> (disbursed) and <code>funds_committed</code> (obligated, not yet spent). Statewide <code>funds_spent</code> totals <b>$83,655,836</b> across 773 programs, which matches the Trust's publicly reported ~$80M spent through Dec 31, 2024, the project's sanity check. The auditable money-out figure is the spent column; any combined "spent + committed" figure is labeled as such.</p>
+<h3>Category mix (cross-cut 1)</h3>
+<p>Each program carries the legal Exhibit E strategy codes (<code>exhibit_e</code>) and the dashboard's thematic label (<code>addresses_cooccurring</code>). The dollar-weighted mix assigns each program to one primary bucket by a deterministic priority over those fields. Multi-theme programs are counted once at their dominant code, which is noted because it inflates the "Criminal-Justice / Jails" bucket with legitimate jail-based treatment; the cleaner figure is the recipient-name carceral screen.</p>
+<h3>Carceral total ($27.6M)</h3>
+<p>Recipient-name regular-expression screen of <code>managing_org</code> for prison, jail, correctional, probation, sheriff, district attorney, and police. 50 programs, $8.66M spent + $18.94M committed.</p>
+<h3>Spend-down (cross-cut 2)</h3>
+<p>Statewide money-in summed from the distribution spreadsheets across 2023–2025 ($404,303,619), divided into statewide money-out ($83,655,836) = 20.7%. Per-county the same join yields each county's deployment rate.</p>
+<h3>Concentration (cross-cut 3)</h3>
+<p>Grouped by <code>managing_org</code>, summed spent + committed, ranked. Top-10 share = 27.4% of all dollars across 493 unique recipients.</p>
+<h3>Geographic equity (cross-cut 4)</h3>
+<p>County dollars joined to 2023 overdose deaths. Money-in per death ranges $52k–$168k (allocation is roughly even); the disparity is in deployment, so the finding is framed as idle money in hard-hit counties, not unequal allocation.</p>
+<h3>Donor match (Play 2)</h3>
+<p>Recipient principals and approving officials were searched as contributors and as committee filers in the PA campaign-finance export. A match counts as a self-dealing link only where the recipient both holds settlement money in a county and donated to that county's approving official. PrimeCare's principals donated to Chester commissioners while PrimeCare held a Chester jail-MAT contract; each contribution's contributor, title, employer, amount, and date was confirmed against the source line.</p>
+
+<h2 id="tools">4. Tools and environment</h2>
+<p>Windows 11, PowerShell and git-bash. CSV work ran through PowerShell <code>Import-Csv</code>, which parses the quoted multi-line program descriptions correctly where line-based tools would mangle them, and API calls ran through <code>curl</code> with <code>sha256sum</code> for hashing. Every query is preserved as a re-runnable script in <code>06-harness/</code>: <code>usaspending.sh</code>, <code>propublica.sh</code>, <code>courtlistener.sh</code>, <code>sam_exclusions.sh</code>, <code>crosscut.ps1</code>, <code>refine.ps1</code>, <code>entities.ps1</code>, <code>merge_entities.ps1</code>.</p>
+<p class="note">Python 3.12 (with pandas) and Node are installed on this machine but sit off the default PATH and are shadowed by the Microsoft Store stub, so this run used PowerShell and curl throughout. Future runs can use the real Python by full path for the same CSV parsing; see the root <code>CLAUDE.md</code>.</p>
+
+<h2 id="limits">5. Limits and known caveats</h2>
+<ul>
+<li><b>MHEES codes not assigned.</b> The investigator toolkit that assigns them is not installed in this environment; findings carry a proposed confidence tag instead.</li>
+<li><b>Entity spelling variants.</b> The source data repeats recipients under slightly different spellings (e.g. <code>Kudu Creative LLC</code> vs <code>KUDU Creative</code>), splitting totals; consolidated figures are stated in the narrative.</li>
+<li><b>Double-dipping is co-funding, not proven supplantation.</b> The federal-award totals are documented; the overlap test (same scope and period) and the county-budget supplantation test are not yet run.</li>
+<li><b>PA Dept. of State registry is Cloudflare-gated</b> to scripted access; vendor principals were recovered from mirrors and remain <code>[UNVERIFIED]</code> on exact formation dates pending a browser pass.</li>
+<li><b>SAM.gov debarment screen needs an API key</b> not present here.</li>
+<li><b>Federal OpenFEC matching</b> rate-limited the demo key and returned common-name coincidences; treated as <code>[UNVERIFIED]</code>.</li>
+<li><b>One roster assertion to confirm:</b> that Moskowitz and Maxwell sat as Chester commissioners through the settlement-approval votes.</li>
+</ul>
+
+<footer>PA Opioid-Settlement Spending Investigation · v1.0 · generated 2026-06-17</footer>
+</main></div></body></html>

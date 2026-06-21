@@ -1,0 +1,75 @@
+county,org,program_name,spent,committed,alt,operational
+Montgomery County,Montgomery County Correctional Facility,MAT Services - MCCF,916984.73,794684.46,156081.0,True
+Montgomery County,Montgomery County Department of Public Safety,Montgomery County Overdose Response Team (MCORT),735109.81,726908.76,249178.0,False
+Delaware County,George W. Hill Correctional Facility,Medication Assisted Treatment - George W. Hill,646680.8,0.0,852322.87,True
+Westmoreland County,Gateway Rehab,Gateway Rehab,577267.0,577267.0,800000.0,False
+Westmoreland County,"Westmoreland County Department of Human Services, Department of Community Relations and Prevention",Department of Community Relations and Prevention,523530.55,396158.83,56203.84,True
+Cumberland County,Cumberland County Criminal Justice Services,Cumberland County Problem-Solving Courts,418458.93,997912.13,240136.56,False
+Butler County,Butler County Prison,Prison MAT,414175.4,232634.88,187610.72,False
+Bucks County,County of Bucks Human Services,Co-Responder Program,385135.18,200031.26,500000.0,False
+Northampton County,Northampton SCA,Recovery Centers,319530.76,74649.66,400000.0,False
+Beaver County,Beaver County SCA,Case Management Services for Beaver County Residents (Rd 2),315550.76,552988.2,43525.5,True
+Indiana County,The Brigid House,Recovery Housing,200000.0,0.0,76990.31,False
+Luzerne County,Luzerne/Wyoming Counties Drug & Alcohol Program (Luzerne/Wyoming Single County Authority),Prevention Programs,140686.16,276250.14,1261148.0,False
+Montgomery County,Montgomery County Department of Heath and Human Services,Recovery/Housing Supports,124765.19,200000.0,502078.0,False
+Lawrence County,Team LC DUI,Lawrence County DUI Program,100000.0,100000.0,150000.0,False
+Bucks County,County of Bucks Human Services,Public Defender Social Service Advocate (Rd 3),97263.85,73407.91,97000.0,True
+Berks County DA,YMCA of Reading and Berks County,Drug Court Recovery House Renovations,80000.0,0.0,779415.0,True
+Cumberland County,Cumberland-Perry Drug & Alcohol Commission,Student Assistance Early Intervention,79398.38,137074.9,137276.98,False
+Franklin County,Franklin Fulton County SCA,Recovery Oriented Systems Care Specialist,78813.55,0.0,18846.14,False
+Luzerne County,Luzerne/Wyoming Counties Drug & Alcohol Program (Luzerne/Wyoming Single County Authority),Expansion of Warm Hand-Off Programs and Recovery Services,78132.0,338804.3,105150.0,False
+Dauphin County,UPMC in Central PA,UPMC Center for Addiction Recovery,75000.0,150000.0,120000.0,False
+Dauphin County,Bethany Christian Services,Bethany Christian Services - ReNew,75000.0,138627.0,11036.39,False
+Dauphin County,Hamilton Health Center,Hamilton Health Opioid Remediation Program,75000.0,62367.98,58216.0,False
+Dauphin County,JFT Recovery and Veterans Support Services,JFT Recovery and Re-entry,74984.0,67412.0,76628.0,False
+Butler County,Butler County Prison,MX908 with LETI Program,65950.68,0.0,35511.0,True
+Clearfield County,Clearfield County Jail,Contraband Prevention,65890.0,0.0,65000.0,False
+Cumberland County,Cumberland-Perry Drug & Alcohol Commission,Evidence-Based Prevention,65010.58,126227.99,320271.83,False
+Allentown City,"City of Allentown, Allentown Health Bureau",Opioid Prevention Manager salary support,62957.0,66440.0,67468.81,True
+Beaver County,Beaver County SCA,Treatment Services for Beaver County Residents - Including MAT,61710.73,139714.38,11853.27,False
+Somerset County,Beal Counseling & Consulting,MAT program support,60000.0,0.0,67782.0,False
+Dauphin County,Arcana Recovery,Arcana Transforming and Monitoring Recovery Support,59295.0,59110.0,30000.0,False
+Dauphin County,Catholic Charities of the Dioceses of Harrisburg,Catholic Charities - Saint Samuel Center Social Determinates of Health,57832.25,131024.5,1244156.28,True
+Armstrong County,Armstrong-Indiana-Clarion Drug and Alcohol Commission,Student Assistance Program,56379.54,17936.46,20464.42,True
+Somerset County,The Next Step Center,Housing and housing case management,50000.0,0.0,39472.0,True
+Lawrence County,Glade Run Lutheran Services,Lawrence County Family Wellness,50000.0,0.0,150000.0,False
+Elk County,Elk County Prison,OUD Service Connection,40602.34,0.0,40602.34,False
+Somerset County,Beal Counseling & Consulting,BCC Jail services,40000.0,0.0,27026.0,True
+Dauphin County,Dauphin County,County Administrative Oversight,37157.29,186003.14,40000.0,True
+Somerset County,Open Rhodes 2 Recovery Inc.,Open Rhodes 2 Recovery Inc.,31000.0,0.0,3100.0,False
+Perry County,Cumberland-Perry Drug & Alcohol Commission,Evidence-Based Prevention and Early Intervention Services,29593.0,95907.0,64265.0,False
+Dauphin County,Dauphin County CASA,Dauphin County CASA,28000.0,39203.85,235293.0,True
+Bucks County,"Bucks County Drug and Alcohol Commission, Inc.",Community Based Mini-Grants - Bensalem Police Department PAL Program,25000.0,25000.0,40000.0,False
+Bucks County,ARC Caring for the Caregiver,Community Based Mini-Grants - ARC Caring for the Caregiver,24197.01,2608.97,15000.0,False
+Somerset County,Twin Lakes Center,Recovery Support Services,22000.0,0.0,36702.0,False
+Bucks County,Family Service Association of Bucks County,Community Based Mini-Grants - Family Service Association of Bucks County,21844.14,29812.02,170000.0,False
+Bucks County,Sweatshirt of Hope,Community Based Mini-Grants - Sweatshirt of Hope,20275.0,0.0,95825.0,False
+Bucks County,County of Bucks Human Services,24/7 Crisis Stabilization Unit,16400.0,2650800.0,14790253.0,False
+Westmoreland County,The Hill Group,GAP Analysis,15600.0,8400.0,16000.0,False
+York County,York Area United Fire & Rescue,First Responder Training,15000.0,15000.0,5629.44,True
+Bucks County,"Conquering Life Prison and Recovery Ministries, Inc. (CLPRM)","Community Based Mini-Grants - Conquering Life Prison and Recovery Ministries, Inc. (CLPRM)",14955.19,21232.98,20000.0,False
+Beaver County,"Drug and Alcohol Services of Beaver Valley, Inc.",DASBV Infrastructure Expansion,11540.0,0.0,4923.56,False
+Somerset County,Somerset SCA for Drug & Alcohol,Somerset County Jail Case Management,11210.0,0.0,12884.54,False
+Westmoreland County,Westmoreland Community Action,Westmoreland Community Action - Recovery Employment Partnership/Recovery Friendly Workplace,10895.0,138145.73,313044.98,False
+Bucks County,County of Bucks Human Services,Bucks County Emergency Shelter,9042.17,99695.66,2000000.0,False
+Cameron County,Cameron County Salary Board,Governmental Agency Assistance Initiatives,8949.0,20370.15,128725.81,True
+Erie County,Men of the Community,Harm Reduction Supply - Targeted Street Outreach,8754.69,10623.31,50000.0,True
+Dauphin County DA,Dauphin County District Attorney's Office,Co-responder Program,7180.61,0.0,596520.0,False
+Somerset County,Twin Lakes Center,24/hr Accessline,6000.0,0.0,6000.0,True
+Bucks County,"Bucks County Drug and Alcohol Commission, Inc.",Bucks County Grand Family Resources,5871.09,19128.91,15000.0,True
+Bucks County,"Bucks County Drug and Alcohol Commission, Inc.",Criminal Justice Drug/Alcohol Assessment Project,5309.02,16609.98,90000.0,False
+Blair County,Blair County Department of Social Services,2024 SAP Networking Day,5000.0,0.0,366.4,True
+Fulton County,Fulton County Family Partnership,Recovery To Employment - ARC FIRE,2180.66,102819.34,895000.0,True
+Somerset County,Twin Lakes Center,Overdose Awareness Event,1500.0,0.0,1017.71,False
+Clearfield County,Penn State Extension - Clearfield County,Farm Stress Paycheck Inserts,180.0,0.0,180.0,False
+Adams County,County,Human Service Coordinator (Rd 3),0.0,13520.0,77740.0,True
+Bucks County,"Bucks County Drug and Alcohol Commission, Inc.",Community Based Mini-Grant - Bucks County Community College,0.0,25000.0,75000.0,True
+Bucks County,"Bucks County Drug and Alcohol Commission, Inc.",Community Based Mini-Grants - Bristol Township School District After School,0.0,18817.0,100000.0,True
+Dauphin County,LivingWell Institute,LivingWell Family Restoration Program,0.0,35000.0,525000.0,False
+Dauphin County,Samara Center,Samara Center for Individual and Family Growth,0.0,51136.3,55000.0,False
+Dauphin County,Catholic Charities,Catholic Charities Free Walk-In Outpatient Clinic,0.0,75000.0,528371.0,True
+Dauphin County,Hamilton Health Center,Hamilton Health Center Opioid Remediation II,0.0,75000.0,572610.0,False
+Dauphin County,A New Tomorrow,A New Tomorrow Recovery and Reentry Support Services,0.0,20000.0,150000.0,False
+Lawrence County,New Castle City Fire Department,Opioid Overdose Response Equipment,0.0,27510.0,27510.0,False
+Montgomery County,Montgomery County Department of Health and Human Services,Montgomery County Mobile Crisis Response Team,0.0,390000.0,7545028.0,False
+Wayne County,Commissioners/SCA,Female Sober Living House,0.0,1200000.0,225080.0,False

@@ -1,0 +1,58 @@
+<!doctype html><html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Source Archive — PA Opioid Settlement Spending</title>
+<link rel="stylesheet" href="assets/style.css">
+</head><body><div class="wrap">
+<nav class="side">
+  <div class="brand">PA Opioid Settlement<br>Spending</div>
+  <h2>Documents</h2>
+  <a href="index.html">Index &amp; overview</a>
+  <a href="one-pager.html">One-pager</a>
+  <a href="findings.html">Full findings</a>
+  <a href="methodology.html">Methodology</a>
+  <a href="archive.html">Source archive</a>
+  <h2>Manifest files</h2>
+  <a href="../01-sources-archive/MANIFEST.md">MANIFEST.md (129 hashes)</a>
+  <a href="../01-sources-archive/PROVENANCE-data-spine.md">PROVENANCE — data spine</a>
+  <a href="../01-sources-archive/PROVENANCE-plays.md">PROVENANCE — plays</a>
+</nav>
+<main>
+<h1>Source Archive</h1>
+<div class="doc-meta">
+  <span><b>Artifacts:</b> 129 files</span>
+  <span><b>Size:</b> 117 MB</span>
+  <span><b>Generated:</b> 2026-06-17</span>
+  <span><b>Integrity:</b> SHA-256 per file</span>
+</div>
+
+<p>Every external source the investigation rests on was downloaded to disk and fixed with a SHA-256 hash. The full per-file manifest is <a href="../01-sources-archive/MANIFEST.md"><code>01-sources-archive/MANIFEST.md</code></a>; which URL each file came from is recorded in the two provenance ledgers beside it.</p>
+
+<h2>What's archived</h2>
+<table>
+<tr><th>Folder</th><th class="num">Files</th><th>Contents</th></tr>
+<tr><td><code>dashboard/</code></td><td class="num">14</td><td>ArcGIS Experience config, feature-service metadata, and the full <code>/query</code> pulls for the County and Law-Enforcement program lists.</td></tr>
+<tr><td><code>distributions/</code></td><td class="num">3</td><td>Trust payment spreadsheets, Payments 3–5 (2023–2025).</td></tr>
+<tr><td><code>campaign-finance/</code></td><td class="num">6</td><td>PA DOS Full Campaign Finance Export ZIPs 2022–2025, plus readme and landing page. (The 960MB extracted text is reproducible from these and is not archived.)</td></tr>
+<tr><td><code>api/</code></td><td class="num">78</td><td>Per-entity ProPublica 990, USASpending federal-award, CourtListener litigation, and OpenFEC responses.</td></tr>
+<tr><td><code>web/</code></td><td class="num">25</td><td>Archived pages: Trust board roster, county-official rosters, the four rejection appeals, vendor-principal lookups.</td></tr>
+<tr><td><code>overdose/</code></td><td class="num">3</td><td>PA DOH Socrata overdose-death dataset (<code>azzc-q64m</code>) and catalog.</td></tr>
+</table>
+
+<h2>How to verify any figure</h2>
+<p>Pick a finding, find the file it cites, and re-hash it:</p>
+<blockquote><code>sha256sum 01-sources-archive/campaign-finance/pacf_2023.zip</code></blockquote>
+<p>Compare the output against the matching row in <code>MANIFEST.md</code>. A match means the bytes are identical to what the finding was drawn from. The provenance ledgers map each file back to its origin URL and the timestamp it was retrieved.</p>
+
+<h2>Chain from finding to source</h2>
+<table>
+<tr><th>Finding</th><th>Archived source</th></tr>
+<tr><td>PrimeCare → Chester commissioners ($15,500)</td><td><code>campaign-finance/pacf_2022–2025.zip</code> → <code>04-analysis/donor_match_evidence.csv</code></td></tr>
+<tr><td>$83.7M spent / $404.3M in</td><td><code>dashboard/query_*</code> + <code>distributions/dist_*.xlsx</code></td></tr>
+<tr><td>$27.6M carceral</td><td><code>dashboard/query_June25_County_ProgramList_*.json</code></td></tr>
+<tr><td>Gaudenzia $22.2M federal</td><td><code>api/us2_gaudenzia_inc.json</code></td></tr>
+<tr><td>LUCEO / Kudu / McNees vendors</td><td><code>web/dos_*.html</code> + <code>api/pp_*.json</code></td></tr>
+<tr><td>Overdose denominator (4,719 in 2023)</td><td><code>overdose/overdose_azzc-q64m.csv</code></td></tr>
+</table>
+
+<footer>PA Opioid-Settlement Spending Investigation · v1.0 · Trustless Journalism Protocol · generated 2026-06-17</footer>
+</main></div></body></html>

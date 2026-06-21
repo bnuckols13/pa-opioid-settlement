@@ -1,0 +1,12 @@
+# High-level analytical statement
+
+Pennsylvania built a $404 million machine to abate the opioid epidemic and then spent a fifth of it. The Opioid Misuse and Addiction Abatement Trust has moved $83.7 million out the door since 2023, while roughly $320 million sits undeployed in county accounts. Lackawanna County, which buried 70 people to overdose in 2023, has spent $50,000, nine-tenths of one percent of the $5.7 million it holds.
+
+Where the money does move, it moves toward the institutions that were funded already. Nearly thirty percent of spending, $27.6 million, flows to prisons, probation offices, and police departments, including $46,000 for a DARE program whose ineffectiveness has been documented for thirty years. The Trust rejected Philadelphia's plan to repair homes in Kensington and Chester County's request for a treatment-court prosecutor, then approved settlement money for a private prison's medical contract and for county staff positions that drew other funding alongside it.
+
+The body making these decisions is composed of the parties receiving the money. Among the thirteen trustees, the ones who run organizations run organizations that draw settlement dollars: Stuart Fisk manages Allegheny County's opioid funds and sits on the board that audits them while Allegheny drew $625,007; Shea Madden directs the West Branch Drug and Alcohol Commission, which drew $396,653. The remaining operational trustees govern counties that received between $176,000 and $2 million apiece. The Trust's own internal "unusual spending" flag lands on eighteen programs, seventy percent of those dollars concentrated in a single $3.5 million jail-treatment contract in Allegheny County.
+
+None of this requires proving intent. The dollar figures are the Trust's own, the overdose counts the Health Department's. Together they describe a remediation fund administered by the people it pays, slow to move money and quick to send it to jail, flagging its own largest contracts while the counties the epidemic hit hardest leave the cash in the bank.
+
+---
+*Calibration: these are documented patterns from public data, not adjudicated findings. The donor-to-approver loop (PrimeCare → Chester, $15,500) is real but narrow. The governance-capture and supplantation strands are the stronger material; converting them from "documented" to "provable" needs the Trust's meeting minutes and county budget records, routed through a Right-to-Know request.*

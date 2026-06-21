@@ -1,0 +1,137 @@
+county,money_in,spent,pct_spent,deaths_2023,in_per_death
+Philadelphia,80944028,20434655,25.2,1315,61554
+Allegheny,43347420,11131040,25.7,670,64698
+Delaware,26002066,7179143,27.6,170,152953
+Bucks,22182151,5317500,24.0,132,168047
+Montgomery,17798474,3202221,18.0,178,99991
+Chester,9841072,2778534,28.2,79,124571
+Westmoreland,12249331,2384516,19.5,94,130312
+York,10269377,2128195,20.7,134,76637
+Berks,7152646,2068260,28.9,114,62743
+Northampton,7180076,2018221,28.1,61,117706
+Fayette,5014790,1745129,34.8,77,65127
+Lehigh,9596399,1500111,15.6,146,65729
+Beaver,5099541,1433682,28.1,67,76113
+Cambria,5727790,1354193,23.6,66,86785
+Luzerne,12151985,1265508,10.4,140,86800
+Cumberland,4577350,1204122,26.3,37,123712
+Dauphin,6698931,1185053,17.7,116,57749
+Butler,4688124,1106595,23.6,43,109026
+Carbon,2963320,909001,30.7,28,105833
+Monroe,3784688,780526,20.6,56,67584
+Lancaster,8633880,774877,9.0,84,102784
+Mercer,3732819,726377,19.5,39,95713
+Erie,8115750,697220,8.6,116,69963
+Washington,6437352,666713,10.4,51,126223
+Armstrong,2312901,565601,24.5,19,121732
+Lebanon,2284780,530860,23.2,31,73703
+Crawford,2344623,485441,20.7,22,106574
+Schuylkill,4002125,479428,12.0,60,66702
+Somerset,1511725,458970,30.4,18,83985
+Clinton,746414,441145,59.1,6,124402
+Lawrence,3577251,437501,12.2,61,58643
+Franklin,2772543,359940,13.0,30,92418
+Indiana,2684988,333747,12.4,24,111874
+Columbia,1512727,297944,19.7,17,88984
+Northumberland,2435147,297828,12.2,26,93660
+Pike,1302018,296421,22.8,14,93001
+McKean,675691,220746,32.7,,
+Jefferson,712337,219079,30.8,8,89042
+Berks County DA,0,210000,,,
+Clearfield,1333572,207528,15.6,26,51291
+Lycoming,2887646,196653,6.8,24,120319
+Bradford,1150068,196207,17.1,18,63893
+Bedford,950696,183323,19.3,11,86427
+Mifflin,675817,175701,26.0,9,75091
+Elk,600840,160638,26.7,14,42917
+Sullivan,478680,152671,31.9,,
+Wyoming,839723,145228,17.3,,
+Erie County DA,0,145123,,,
+Juniata,511034,142355,27.9,,
+Potter,480547,137151,28.5,,
+Susquehanna,633794,134000,21.1,14,45271
+Tioga,761554,130398,17.1,6,126926
+Allentown City,0,128333,,,
+Perry,845310,120192,14.2,,
+Huntingdon,881948,114004,12.9,7,125993
+Montour,486715,109024,22.4,20,24336
+Centre,1332902,109023,8.2,7,190415
+Snyder,569138,105484,18.5,6,94856
+Union,586080,103691,17.7,,
+Cameron,478680,93949,19.6,,
+Venango,1167611,93795,8.0,18,64867
+Delaware County DA,0,86423,,,
+Clearfield County DA,0,82573,,,
+Clarion,739751,74956,10.1,7,105679
+Fulton,478680,74197,15.5,,
+Bensalem Township,0,71412,,,
+Middletown Township,0,70047,,,
+Forest,478680,64546,13.5,,
+Blair,2804856,51586,1.8,54,51942
+Wayne,1109004,50375,4.5,15,73934
+Lackawanna,5734891,50000,0.9,70,81927
+Norristown Borough,0,45933,,,
+West Norriton Township,0,40000,,,
+Lehigh County DA,0,39925,,,
+Adams,1967896,35505,1.8,7,281128
+Chester County DA,0,23487,,,
+Dauphin County DA,0,22313,,,
+Warren,564742,19687,3.5,10,56474
+Hanover Township,0,19176,,,
+Plains Township,0,10000,,,
+Lock Haven City,0,6681,,,
+Wright Township,0,6501,,,
+Allentown city,234035,0,0.0,,
+Aliquippa city,14244,0,0.0,,
+BERKS COUNTY DA,1219747,0,0.0,,
+BENSALEM TOWNSHIP,280055,0,0.0,,
+District Attorney of Beaver County,246303,0,0.0,,
+Forty Fort borough,51212,0,0.0,,
+CLEARFIELD COUNTY DA,241039,0,0.0,,
+CHESTER COUNTY DA,1461674,0,0.0,,
+BRISTOL TOWNSHIP,259295,0,0.0,,
+BUCKS COUNTY DA,1836061,0,0.0,,
+DAUPHIN COUNTY DA,842372,0,0.0,,
+Coatesville city,128031,0,0.0,,
+DELAWARE COUNTY DA,1640638,0,0.0,,
+District Attorney of Allegheny County,135434,0,0.0,,
+District Attorney of Wyoming County,101463,0,0.0,,
+District Attorney of Philadelphia,2044483,0,0.0,,
+District Attorney of Lawrence County,125140,0,0.0,,
+District Attorney of Erie County,448702,0,0.0,,
+District Attorney of Butler County,273813,0,0.0,,
+Edwardsville borough,63685,0,0.0,,
+FAIRVIEW TOWNSHIP,115558,0,0.0,,
+Exeter borough,51212,0,0.0,,
+LEHIGH COUNTY DA,1199281,0,0.0,,
+Kingston borough,128031,0,0.0,,
+HANOVER TOWNSHIP,128031,0,0.0,,
+Hazleton city,134041,0,0.0,,
+Greene,896029,0,0.0,11,81457
+"Norristown borough, Montgomery County, Pennsylvania",146095,0,0.0,,
+"New Castle city, Lawrence County, Pennsylvania",40363,0,0.0,,
+"Morrisville borough, Bucks County, Pennsylvania",50383,0,0.0,,
+"Lower Southampton township, Bucks County, Pennsylvania",128031,0,0.0,,
+"Lower Makefield township, Bucks County, Pennsylvania",148749,0,0.0,,
+"Mahoning Township, Lawrence County, Pennsylvania",15695,0,0.0,,
+Lock Haven city,50383,0,0.0,,
+NORTHAMPTON COUNTY DA,906460,0,0.0,,
+"Nanticoke city, Luzerne County, Pennsylvania",128031,0,0.0,,
+"Newtown township, Bucks County, Pennsylvania",125958,0,0.0,,
+"Middletown township, Bucks County, Pennsylvania",177241,0,0.0,,
+"Pittsburgh city, Allegheny County, Pennsylvania",1035964,0,0.0,,
+"Wampum Borough, Lawrence County, Pennsylvania",15695,0,0.0,,
+WESTMORELAND COUNTY DA,1045613,0,0.0,,
+Wampum Borough,0,0,,,
+SEPTA,486208,0,0.0,,
+"Plains Township, Luzerne County, Pennsylvania",51311,0,0.0,,
+"Sugar Notch Borough, Luzerne County, Pennsylvania",51212,0,0.0,,
+"Union township, Lawrence County, Pennsylvania",14244,0,0.0,,
+"West Pittston Borough, Luzerne County, Pennsylvania",51212,0,0.0,,
+"West Norriton township, Montgomery County, Pennsylvania",125958,0,0.0,,
+"Warminster township, Bucks County, Pennsylvania",149926,0,0.0,,
+"Warrington township, Bucks County, Pennsylvania",133909,0,0.0,,
+"Wilkes-Barre, City",154392,0,0.0,,
+"Wilkes-Barre city, Township",73075,0,0.0,,
+"Wright Township, Luzerne County, Pennsylvania",51212,0,0.0,,
+"Wyoming Borough, Luzerenre County, Pennsylvania",51212,0,0.0,,

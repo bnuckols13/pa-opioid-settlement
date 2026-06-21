@@ -1,0 +1,20 @@
+# --- Secrets: never commit real credentials (the .env.example template is kept) ---
+.env
+*.env
+**/.env
+*.key
+*_secret*
+.DS_Store
+
+# --- LibreOffice / Office lock & temp files ---
+.~*
+~$*
+*.tmp
+.~lock.*#
+
+# --- Raw bulk source pulls (keep the repo lean & reproducible, not a data dump) ---
+# The hashed MANIFEST / PROVENANCE files are NOT ignored, so chain of custody
+# stays documented even though the raw archives below are excluded.
+01-sources-archive/campaign-finance/*.zip
+01-sources-archive/campaign-finance/*_20*.txt
+**/pa-cf-20*/**

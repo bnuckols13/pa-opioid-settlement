@@ -1,0 +1,51 @@
+# Master Findings, With Receipts
+### Pennsylvania opioid-settlement spending — every confirmed finding, sourced
+
+Generated 2026-06-18. Trustless Journalism Protocol: every figure traces to an archived, SHA-256-hashed source in `01-sources-archive/` (manifest: `MANIFEST.md`; provenance: `PROVENANCE-*.md`). Figures are the unified-pipeline canonical values unless noted. Calibration tags: **[documented]** = arithmetic from public data, no intent inference; **[strong lead]** = real pattern, needs one more record to prove; **[narrow]** = true but limited.
+
+---
+
+> ⚠️ **CORRECTION (2026-06-20) — read before the analytical statement.** Finding 1 below ("spent a fifth," "$320M idle") counts only cash disbursed and is superseded. The checkbook's `funds_committed` column ($105.5M) is additive to `funds_spent` ($83.7M), so money deployed = **$189.1M (46.8%)**, *above* the ~41% national spent-or-committed rate (Johns Hopkins 2024). The spend-down is not a scandal and must not be the lede. Full correction: `DATA-INTEGRITY-committed-vs-spent.md`. The receipts below remain valid as the cash-basis figures they are; the *framing* is what changed.
+
+## Analytical statement
+
+Pennsylvania built a $404 million machine to abate the opioid epidemic and then spent a fifth of it. The Opioid Misuse and Addiction Abatement Trust has moved $83.7 million out the door since 2023, while roughly $320 million sits undeployed in county accounts. Lackawanna County, which buried 70 people to overdose in 2023, has spent $50,000 — nine-tenths of one percent of the $5.7 million it holds. Blair County, 54 dead, has spent 1.8 percent. The shortfall is not in how the money was divided; allocation per overdose death runs evenly across counties. The shortfall is that the money does not move.
+
+What does move bends toward the institutions that caused the epidemic the least and were financed already. Nearly thirty percent of the spending the Trust does approve, $27.6 million, flows to prisons, probation offices, and police departments. Lebanon County alone has committed $11.5 million to its jail and its probation office. The list of recipients includes the North Huntingdon and Rostraver township police departments and a $46,000 DARE program, the school drug-education curriculum whose ineffectiveness has been measured for thirty years. The same Trust that paid for these turned down Philadelphia's plan to repair homes in Kensington and Chester County's request for a treatment-court prosecutor, on the reasoning that such uses sit too far from abatement. A Commonwealth Court judge described the standard from the bench: "If we like it, we'll say yes, and if we don't, we'll say no."
+
+The body applying that standard is composed of the parties receiving the money. Among the thirteen trustees, the ones who run organizations run organizations that draw settlement dollars. Stuart Fisk manages Allegheny County's opioid funds and sits on the board that audits county spending; Allegheny drew $625,007. Shea Madden directs the West Branch Drug and Alcohol Commission, which drew $396,653. Lori Vargo Heffner leads the Northampton County Council, a $2 million recipient, while Northampton is itself appealing a Trust rejection. The remaining operational trustees govern counties funded between $176,000 and $1.1 million. The Trust's own internal "unusual spending" flag falls on eighteen programs, and seventy percent of those flagged dollars sit in one place: a $3.5 million jail-treatment contract with Tadiso Inc. in Allegheny County.
+
+Where vendors enter, the money sometimes leaves the clinical world entirely. Six hundred thousand dollars went to LUCEO Images, a Colorado advertising agency that is not a Pennsylvania entity, for an Allegheny County ad campaign. Roughly $992,000 went to Kudu Creative, an Easton marketing shop. Another $215,000 went to McNees Strategic Solutions, a Harrisburg lobbying firm. And in the one place the contracting and the campaign money touch, PrimeCare Medical — holder of a $2.26 million contract to provide addiction treatment inside the Chester County Prison — saw its president and chief operating officer give $15,500 to the campaign committees of the two Chester County commissioners who approve that spending, two of the gifts $5,000 each, two days apart, in March 2023, as the county's allocation was being decided.
+
+The settlement money is also stacking onto budgets that already existed. Seventy-four programs draw settlement dollars alongside $38.5 million in other funding; twenty-two of those put the money into salaries and staff positions. Delaware County's privately run George W. Hill prison took $647,000 in settlement money for medical treatment it was already funding with $852,000 from elsewhere. Bucks County folded $2.67 million of settlement money into a crisis-stabilization unit whose total budget runs to $17.5 million. The national settlement requires these dollars to supplement existing spending rather than replace it; whether that line held is a question the county budgets will answer.
+
+None of the core of this requires proving anyone's intent. The dollar figures are the Trust's own, pulled from its public dashboard. The overdose counts are the Health Department's. The contributions are line items in the Commonwealth's campaign-finance export. What they describe together is a remediation fund administered by the people it pays, slow to move money and quick to send it to jail, flagging its own largest contracts while the counties the epidemic hit hardest leave the cash in the bank.
+
+---
+
+## Receipts
+
+| # | Finding | Figure | Origin source | Computed in | Calibration |
+|---|---|---|---|---|---|
+| 1 | Spend-down gap | $404,303,619 in / $83,655,836 out = **20.7%**; ~$320M idle | Trust distribution XLSX (Payments 3–5) + SSRI ArcGIS `June25_County/LE_ProgramList` FeatureServer | `04-analysis/canonical/headline_stats.csv`, `money_in_out_by_county.csv` | **[documented]** |
+| 2 | Lackawanna idle | 70 OD deaths (2023); $5,734,891 in; **$50,000 spent (0.9%)**; Blair 1.8% | distributions XLSX + PA DOH Socrata `azzc-q64m` | `money_in_out_by_county.csv` | **[documented]** |
+| 3 | Carceral spending | **$27,596,718** to 40 prison/jail/probation/DA/police orgs; Lebanon ~$11.5M; North Huntingdon + Rostraver township PDs | ArcGIS `County` + `LE_ProgramList` layers | `04-analysis/canonical/carceral_recipients.csv` | **[documented]** |
+| 4 | DARE / LE layer | 35 LE programs, ~$1.5M; **$46,221 to Bensalem DARE**; Lehigh DA MAT $387,316 | ArcGIS `June25_LE_ProgramList` FeatureServer | `deep-dive/04_law_enforcement_programs.csv` | **[documented]** |
+| 5 | Governance capture | Fisk/Allegheny DHS **$625,007**; Madden/West Branch SCA **$396,653**; Heffner/Northampton $2.02M; Davis-Jones/DDAP $98,123 | Trust board roster (`trust_board.md`) × checkbook | `deep-dive/02_trustee_conflicts.csv` | **[strong lead]** (recusal/vote record = RTK) |
+| 6 | Donor → approver | PrimeCare principals (Bavington Pres., Haskins COO) gave **$15,500** to Chester commissioners Moskowitz ($8,500) + Maxwell ($7,000), 2022–23; two $5,000 COO gifts Mar 3 & 5 2023; holds **$2,255,212** Chester jail-MAT contract | PA DOS Full Campaign Finance Export `contrib_2022-2025` + ArcGIS | `02-data/donor_matches.csv`; `plays/donor_match_evidence.csv` | **[strong lead]** (confirm they sat through vote) |
+| 7 | Trust's own flags | **18 programs** flagged `unusual_spending`, ~$5.0M; **Tadiso Inc. $3.5M "Jail MAT" Allegheny** = 70% of flagged $ | ArcGIS `unusual_spending_flag` field | `deep-dive/01_trust_flagged_unusual.csv` | **[documented]** (Trust's own flag) |
+| 8 | Non-treatment vendors | **LUCEO Images $600,000** (Colorado ad agency, not a PA entity); **Kudu Creative ~$992,630** (marketing); **McNees $215,000** (lobbying); Special Equestrians $32,000 | ArcGIS + PA DOS / NPPES principal lookups | `findings-plays-2-4.md` §4a; `plays/ref/forprofit_principals.md` | **[documented]** $ / **[strong lead]** intent |
+| 9 | Federal double-dip | **Gaudenzia $30,131,865** (72 awards); Biobot $1,478,618 NIH (R44DA051106, MA-based, screened separately) | USASpending `spending_by_award` (PA-located, tight name match) | `02-data/entities_enriched.csv` | **[strong lead]** (overlap test pending) |
+| 10 | Supplantation | 74 co-funded programs ($7.66M spent vs $38.5M other); **George W. Hill private prison $647k + $852k other**; **Bucks crisis unit $2.67M of $17.5M**; Allentown "Opioid Prevention Manager salary" | ArcGIS `alt_funding` field | `deep-dive/05_supplantation_alt_funding.csv` | **[strong lead]** (county budgets = RTK) |
+| 11 | Rejected vs approved | Somerset $30k (docket **244 MD 2024**, lost); Philadelphia **$3.4M of $7.5M** Kensington home-repair; Chester deputy-DA; Northampton newsletter; Leadbetter quote | Commonwealth Court + Spotlight PA / WESA / WHYY | `plays/ref/rejected_appeals.md` | **[documented]** |
+| 12 | Officer comp | **York Opioid Collaborative**: 20% officer-comp ratio + **$414,273** recipient; Photography Without Borders 57% ($10k) | ProPublica 990 (Play 1) | `deep-dive/03_officer_comp_outliers.csv` | **[strong lead]** (York) / **[narrow]** (rest) |
+| 13 | Concentration | Top-10 recipients = **28.5%** of all dollars across 476 canonical recipients | ArcGIS, post entity-normalization | `04-analysis/canonical/by_org.csv` | **[documented]** |
+
+## What is NOT proven (honesty ledger)
+- **Litigation screen is broken** in the unified run (generic-name over-match: "County" 3.3M hits). Only the hand-verified **Wellpath (54 hits)** is reliable. Needs the same de-garbaging the federal screen got.
+- **Intent / quid pro quo** on the donor loop and the board conflicts is not established; that is the gap RTK closes (meeting minutes, recusal records, vote tallies).
+- **Supplantation** is flagged from co-funding; proving replacement needs county budgets pre/post-2022.
+- **Federal double-dip** is co-funding, not overlapping scope; the program-vs-grant scope/period test is unrun.
+- SAM.gov debarment and OpenFEC federal donor passes are `[UNVERIFIED]` pending API keys in `.env`.
+
+*Full provenance with SHA-256 for every artifact: `01-sources-archive/MANIFEST.md` (129 files) + `PROVENANCE-data-spine.md` / `PROVENANCE-plays.md`.*

@@ -1,0 +1,652 @@
+{
+  "results" :
+    [
+      {
+        "resource" :
+          {
+            "name" : "Estimated Drug Overdose Deaths CY 2012-Current County Health",
+            "id" : "azzc-q64m",
+            "resource_name" : null,
+            "parent_fxf" : [],
+            "description" : "Prior dataset name - Estimated Accidental and Undetermined Drug Overdose Deaths CY 2012-Current County Health <br>\nView annual counts of Any Drug overdose deaths for 2012 forward, including provisional estimates of annual counts of overdose deaths for recent years, as noted with an asterisk and the month the data was pulled. NOTE: Finalized death records for overdose deaths are often delayed by 3-6 months. Counties labeled “no value” have data suppressed because the counts are between 1 and 9. Counts do not include suicides or homicides where someone intended to harm another person by poisoning.<br>\nOverdose Deaths are classified using the International Classification of Diseases, Tenth Revision (ICD–10). Drug-poisoning deaths are identified using underlying cause-of-death codes X40–X44, and Y10–Y14, and include the following:<br> \n      -\tR99 when the Injury Description indicates an overdose death. <br>\n      -\tX49 when literal COD is Mixed or Combined or Multiple Substance Toxicity, as these are likely drug overdoses <br>\n      -\tX47 when substance indicated is difluoroethane, alone or in combination with other drugs<br>\n   - X85 when it does not appear that someone intended to harm another person by poisoning <br>\nSource Office of Drug Surveillance and Misuse Prevention* <br>\n* These data were supplied by the Bureau of Health Statistics and Registries, Harrisburg, Pennsylvania. The Bureau of Health Statistics and Registries speciﬁcally disclaims responsibility for any analyses, interpretations or conclusions.<br>\nAny Drug Overdose Death - all drug overdose deaths, regardless of type of drug involved, excluding alcohol only deaths",
+            "attribution" : "Department of Health",
+            "attribution_link" : null,
+            "contact_email" : null,
+            "type" : "dataset",
+            "updatedAt" : "2025-11-04T19:09:10.000Z",
+            "createdAt" : "2019-03-14T19:53:43.000Z",
+            "metadata_updated_at" : "2025-11-04T19:09:09.000Z",
+            "data_updated_at" : "2025-11-04T19:09:10.000Z",
+            "page_views" :
+              {
+                "page_views_last_week" : 23,
+                "page_views_last_month" : 65,
+                "page_views_total" : 7144,
+                "page_views_last_week_log" : 4.584962500721157,
+                "page_views_last_month_log" : 6.044394119358453,
+                "page_views_total_log" : 12.80271829598318
+              },
+            "columns_name" :
+              [
+                "Year",
+                "Suppression Information",
+                "Type of Overdose Death",
+                "County Code Number",
+                "County Code Text",
+                "State FIPS Code",
+                "County FIPS",
+                "Latitude",
+                "Longitude",
+                "Georeferenced Latitude & Longitude",
+                "Pennsylvania County Boundaries",
+                "Pa Senatorial Districts (2017-01)",
+                "Municipality Boundary",
+                "Pa House Districts (2017-01)",
+                "Pa School Districts (2017)",
+                "County",
+                "Count"
+              ],
+            "columns_field_name" :
+              [
+                "year",
+                "suppression_information",
+                "estimate_description",
+                "county_code_number",
+                "county_code_text",
+                "state_fips_code",
+                "county_fips",
+                "latitude_longitude",
+                "longitude",
+                "geocoded_column_1",
+                ":@computed_region_nmsq_hqvv",
+                ":@computed_region_d3gw_znnf",
+                ":@computed_region_amqz_jbr4",
+                ":@computed_region_r6rf_p9et",
+                ":@computed_region_rayf_jjgk",
+                "county",
+                "count"
+              ],
+            "columns_datatype" :
+              [
+                "Text",
+                "Text",
+                "Text",
+                "Number",
+                "Text",
+                "Text",
+                "Text",
+                "Text",
+                "Text",
+                "Point",
+                "Number",
+                "Number",
+                "Number",
+                "Number",
+                "Number",
+                "Text",
+                "Number"
+              ],
+            "columns_description" :
+              [
+                "Calendar Year. The the data is based on annual counts of Accidental or Undetermined overdose deaths for 2012 forward, including provisional estimates of annual counts of overdose deaths for recent years, as noted with an asterisk and the month the data was pulled. NOTE: Finalized death records for overdose deaths are often delayed by 3-6 months. Counties labeled “no value” have data suppressed because the counts are between 1 and 9.",
+                "Description when information is suppressed. If the field is blank, then the information is available. Information is not displayed when count is between 1 and 9.",
+                "Indicates Any Drug (all drug overdose deaths, regardless of type of drug involved, excluding alcohol only deaths) or Opioid (any overdose death involving opioids, prescription or illegal)",
+                "There are 67 counties in Pennsylvania. They are number 01 through 67 in alphabetical order; 00 identifies the statewide totals.",
+                "There are 67 counties in Pennsylvania. They are number 01 through 67 in alphabetical order; 00 identifies the statewides totals. This column has the codes formatted as text fields to integrate with other files where county codes are used in place of names and for easier coding within certain software",
+                "These are the first 2 digits of the 5-digit Federal Information Processing Standard (FIPS) code that designate the State association. Each State has its own 2-digit number and each County within the state has its own 3-digit number which are combined into a 5-digit number to uniquely identify every US county. For more technical details : Federal Information Processing Standards Publications (FIPS PUBS) are issued by the National Institute of Standards and Technology (NIST) after approval by the Secretary of Commerce pursuant to Section 111 (d) of the Federal Property and Administrative Services Act of 1949 as amended by the Computer Security Act of 1987, Public Law 100-235. Federal Information Processing Standard (FIPS) 6-4, Counties and Equivalent Entities of the U.S., Its Possessions, and Associated Areas -- 90 Aug 31 , provides the names and codes that represent the counties and other entities treated as equivalent legal and/or statistical subdivisions of the 50 States, the District of Columbia, and the possessions and freely associated areas of the United States. Counties are considered to be the \"first-order subdivisions\" of each State and statistically equivalent entity, regardless of their local designations (county, parish, borough, etc.). Information gathered from census data - https://www.census.gov/library/reference/code-lists/ansi.html",
+                "The FIPS county code is a five-digit Federal Information Processing Standard (FIPS) code (FIPS 6-4) which uniquely identifies counties and county equivalents in the United States, certain U.S. possessions, and certain freely associated states. This is the 3-digit part of the 5-digit county FIPS code specifically standing for the county.",
+                "If the Latitude point is null, then the county is unknown. This is a generic point for latitude in each county to give the ability to create visualizations such as map layers. The latitude for the state of Pennsylvanian will fall to the south east of Pennsylvania actually in Maryland so that the information for a statewide total can also be displayed on a map layer without affecting information in another county.",
+                "If the Longitude point is null, then the county is unknown. This is a generic point for longitude in each county to give the ability to create visualizations such as map layers. The longitude for the state of Pennsylvanian will fall to the south east of Pennsylvania actually in Maryland so that the information for a statewide total can also be displayed on a map layer without affecting information in another county.",
+                "A generic georeferenced Latitude & Longitude point within the county. These points can be used to create visualizations such as maps to show the data by county. A point is also provided for outside of the state (on a map it will sit to the southeast of the state). This number represents the total number for the state and this location provides a spot on a map to display the PA number without having it duplicate within a county when using in a mapping visual.",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "Pennsylvania County name; includes PENNSYLVANIA for the statewide rates. There are 67 counties in Pennsylvania. ",
+                "Number of overdose deaths for each county and PENNSYLVANIA for overdoses of any drug, excluding alcohol only"
+              ],
+            "columns_format" :
+              [
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {}
+              ],
+            "download_count" : 1636,
+            "provenance" : "official",
+            "lens_view_type" : "tabular",
+            "lens_display_type" : "table",
+            "locked" : false,
+            "backend" : "nbe",
+            "blob_mime_type" : null,
+            "hide_from_data_json" : false,
+            "publication_date" : "2020-03-05T20:19:36.000Z"
+          },
+        "classification" :
+          {
+            "categories" : [],
+            "tags" : [],
+            "domain_category" : "Opioid Related",
+            "domain_tags" :
+              [ "opioid", "death", "doh", "drug", "health", "overdose" ],
+            "domain_metadata" :
+              [
+                {
+                  "key" : "Data-Management_Release-Level",
+                  "value" : "Provisional"
+                },
+                {
+                  "key" : "Data-Management_Business-Owner",
+                  "value" : "Department of Health (DOH)"
+                },
+                {
+                  "key" : "Data-Management_Update-Frequency",
+                  "value" : "Quarterly"
+                }
+              ]
+          },
+        "metadata" :
+          {
+            "domain" : "data.pa.gov",
+            "license" : "Public Domain U.S. Government"
+          },
+        "permalink" : "https://data.pa.gov/d/azzc-q64m",
+        "link" : "https://data.pa.gov/Opioid-Related/Estimated-Drug-Overdose-Deaths-CY-2012-Current-Cou/azzc-q64m",
+        "owner" :
+          {
+            "id" : "6jh9-ydjy",
+            "user_type" : "interactive",
+            "display_name" : "Jere Matthews"
+          },
+        "creator" :
+          {
+            "id" : "6jh9-ydjy",
+            "user_type" : "interactive",
+            "display_name" : "Jere Matthews"
+          }
+      },
+      {
+        "resource" :
+          {
+            "name" : "Estimated Accidental and Undetermined Drug Overdose Deaths with Demographics CY 2012-Current Statewide Health",
+            "id" : "jkby-9mqm",
+            "resource_name" : null,
+            "parent_fxf" : [],
+            "description" : "View annual counts of Accidental or Undetermined overdose deaths for 2012 forward, including provisional estimates of annual counts of overdose deaths for recent years, as noted with an asterisk and the month the data was pulled.<br> NOTE: Finalized death records for overdose deaths are often delayed by 3-6 months. Counties labeled “no value” have data suppressed because the counts are between 1 and 9.<br>\n-\tOverdose Deaths are classified using the International Classification of Diseases, Tenth Revision (ICD–10). Drug-poisoning deaths are identified using underlying cause-of-death codes X40–X44, and Y10–Y14, and include the following: <br>\n-\tR99 when the Injury Description indicates an overdose death.<br>\n-\tX49 when literal COD is Mixed or Combined or Multiple Substance Toxicity, as these are likely drug overdoses<br>\n-\tX47 when substance indicated is difluoroethane, alone or in combination with other drugs<BR>\n-\tSource Pennsylvania Prescription Drug Monitoring Program*<br> \n\t* These data were supplied by the Bureau of Health Statistics and Registries, Harrisburg, Pennsylvania. The Bureau of Health Statistics and Registries speciﬁcally disclaims responsibility for any analyses, interpretations or conclusions.<br>\n-\tEstimates are broken down by type of drugs involved in the overdose <br>\n-\tAny Drug Overdose Death - all drug overdose deaths, regardless of type of drug involved, excluding alcohol only deaths<br>\n-\tOpioid Overdose Death - any overdose death involving opioids, prescription or illegal",
+            "attribution" : "Department of Health",
+            "attribution_link" : null,
+            "contact_email" : null,
+            "type" : "dataset",
+            "updatedAt" : "2025-11-04T19:12:14.000Z",
+            "createdAt" : "2020-07-27T20:11:46.000Z",
+            "metadata_updated_at" : "2025-11-04T19:12:13.000Z",
+            "data_updated_at" : "2025-11-04T19:12:14.000Z",
+            "page_views" :
+              {
+                "page_views_last_week" : 12,
+                "page_views_last_month" : 25,
+                "page_views_total" : 1483,
+                "page_views_last_week_log" : 3.700439718141092,
+                "page_views_last_month_log" : 4.700439718141093,
+                "page_views_total_log" : 10.535275376620804
+              },
+            "columns_name" :
+              [
+                "Longitude",
+                "Demographic Category",
+                "Georeferenced Latitude & Longitude",
+                "Percent",
+                "Year",
+                "State FIPS Code",
+                "County Code Text",
+                "Demographics",
+                "Pennsylvania County Boundaries",
+                "Pa Senatorial Districts (2020-01)",
+                "Pa School Districts (2019-06)",
+                "Municipality Boundary",
+                "Pa House Districts (2020-01)",
+                "County Name",
+                "Latitude",
+                "Suppression",
+                "County Code Number",
+                "County FIPS"
+              ],
+            "columns_field_name" :
+              [
+                "longitude",
+                "new_demographic_category",
+                "geocoded_column",
+                "percent",
+                "year",
+                "state_fips_code",
+                "county_code_text",
+                "demographics",
+                ":@computed_region_nmsq_hqvv",
+                ":@computed_region_d3gw_znnf",
+                ":@computed_region_rayf_jjgk",
+                ":@computed_region_amqz_jbr4",
+                ":@computed_region_r6rf_p9et",
+                "county",
+                "latitude",
+                "notes",
+                "county_code_number",
+                "county_fips"
+              ],
+            "columns_datatype" :
+              [
+                "Number",
+                "Text",
+                "Point",
+                "Number",
+                "Text",
+                "Text",
+                "Text",
+                "Text",
+                "Number",
+                "Number",
+                "Number",
+                "Number",
+                "Number",
+                "Text",
+                "Number",
+                "Text",
+                "Number",
+                "Text"
+              ],
+            "columns_description" :
+              [
+                "This is a generic point for longitude to give the ability to create visualizations such as map layers. The latitude for the state of Pennsylvanian will fall to the south east of Pennsylvania actually in Maryland so that the information for a statewide total can also be displayed on a map layer without affecting information in another county.",
+                "Groups to assist in creating visualizations. ",
+                "Georeferenced Latitude & Longitude for use in creating mapping visualizations with a generic point for the state. County demographic data is not available at this time.",
+                "Percent of overdose deaths for Pennsylvania for overdoses of any drug, excluding alcohol only by the row demographic",
+                "Calendar Year the data is based on NOTE: 2018 data are Pennsylvania provisional estimates generated from preliminary 2018 mortality data as of 3/2019.",
+                "These are the first 2 digits of the 5-digit Federal Information Processing Standard (FIPS) code that designate the State association. Each State has its own 2-digit number and each County within the state has its own 3-digit number which are combined into a 5-digit number to uniquely identify every US county. For more technical details : Federal Information Processing Standards Publications (FIPS PUBS) are issued by the National Institute of Standards and Technology (NIST) after approval by the Secretary of Commerce pursuant to Section 111 (d) of the Federal Property and Administrative Services Act of 1949 as amended by the Computer Security Act of 1987, Public Law 100-235. Federal Information Processing Standard (FIPS) 6-4, Counties and Equivalent Entities of the U.S., Its Possessions, and Associated Areas -- 90 Aug 31 , provides the names and codes that represent the counties and other entities treated as equivalent legal and/or statistical subdivisions of the 50 States, the District of Columbia, and the possessions and freely associated areas of the United States. Counties are considered to be the \"first-order subdivisions\" of each State and statistically equivalent entity, regardless of their local designations (county, parish, borough, etc.). Information gathered from census data -https://www.census.gov/library/reference/code-lists/ansi.html",
+                "There are 67 counties in Pennsylvania. They are number 01 through 67 in alphabetical order; 00 identifies the statewide totals.",
+                "Groupings of gender, ages, race and ethnicities. ",
+                "This column was automatically created in order to record in what polygon from the dataset 'Pennsylvania County Boundaries' (nmsq-hqvv) the point in column 'geocoded_column' is located.  This enables the creation of region maps (choropleths) in the visualization canvas and data lens.",
+                "This column was automatically created in order to record in what polygon from the dataset 'Pa Senatorial Districts (2020-01)' (d3gw-znnf) the point in column 'geocoded_column' is located.  This enables the creation of region maps (choropleths) in the visualization canvas and data lens.",
+                "This column was automatically created in order to record in what polygon from the dataset 'Pa School Districts (2019-06)' (rayf-jjgk) the point in column 'geocoded_column' is located.  This enables the creation of region maps (choropleths) in the visualization canvas and data lens.",
+                "This column was automatically created in order to record in what polygon from the dataset 'Municipality Boundary' (amqz-jbr4) the point in column 'geocoded_column' is located.  This enables the creation of region maps (choropleths) in the visualization canvas and data lens.",
+                "This column was automatically created in order to record in what polygon from the dataset 'Pa House Districts (2020-01)' (r6rf-p9et) the point in column 'geocoded_column' is located.  This enables the creation of region maps (choropleths) in the visualization canvas and data lens.",
+                "Pennsylvania County name; includes PENNSYLVANIA for the statewide rates. There are 67 counties in Pennsylvania.",
+                "This is a generic point for latitude to give the ability to create visualizations such as map layers. The latitude for the state of Pennsylvanian will fall to the south east of Pennsylvania actually in Maryland so that the information for a statewide total can also be displayed on a map layer without affecting information in another county.",
+                "Description when information is suppressed. If the field is blank, then the information is available, however if the count is between 1 and 9 then the count was not displayed so likewise the percentage will not be displayed. .",
+                "There are 67 counties in Pennsylvania. They are number 01 through 67 in alphabetical order; 00 identifies the statewide totals.",
+                "The FIPS county code is a five-digit Federal Information Processing Standard (FIPS) code (FIPS 6-4) which uniquely identifies counties and county equivalents in the United States, certain U.S. possessions, and certain freely associated states. This is the 3-digit part of the 5-digit county FIPS code specifically standing for the county."
+              ],
+            "columns_format" :
+              [
+                {},
+                {},
+                {},
+                { "precisionStyle" : "percentage", "percentScale" : "1" },
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {}
+              ],
+            "download_count" : 286,
+            "provenance" : "official",
+            "lens_view_type" : "tabular",
+            "lens_display_type" : "table",
+            "locked" : false,
+            "backend" : "nbe",
+            "blob_mime_type" : null,
+            "hide_from_data_json" : false,
+            "publication_date" : "2020-09-01T12:01:05.000Z"
+          },
+        "classification" :
+          {
+            "categories" : [],
+            "tags" : [],
+            "domain_category" : "Opioid Related",
+            "domain_tags" :
+              [
+                "drug",
+                "health",
+                "opioid",
+                "death",
+                "doh",
+                "oud",
+                "overdose"
+              ],
+            "domain_metadata" :
+              [
+                {
+                  "key" : "Data-Management_Release-Level",
+                  "value" : "Provisional"
+                },
+                {
+                  "key" : "Data-Management_Business-Owner",
+                  "value" : "Department of Health (DOH)"
+                },
+                {
+                  "key" : "Data-Management_Update-Frequency",
+                  "value" : "Monthly"
+                }
+              ]
+          },
+        "metadata" :
+          {
+            "domain" : "data.pa.gov",
+            "license" : "Public Domain U.S. Government"
+          },
+        "permalink" : "https://data.pa.gov/d/jkby-9mqm",
+        "link" : "https://data.pa.gov/Opioid-Related/Estimated-Accidental-and-Undetermined-Drug-Overdos/jkby-9mqm",
+        "owner" :
+          {
+            "id" : "6jh9-ydjy",
+            "user_type" : "interactive",
+            "display_name" : "Jere Matthews"
+          },
+        "creator" :
+          {
+            "id" : "6jh9-ydjy",
+            "user_type" : "interactive",
+            "display_name" : "Jere Matthews"
+          }
+      },
+      {
+        "resource" :
+          {
+            "name" : "Governor's Executive Budget Program Measures SFY 2017 - Current Annual Statewide Health",
+            "id" : "pqba-6idx",
+            "resource_name" : null,
+            "parent_fxf" : [],
+            "description" : "The information included in this dataset is for the Governor’s Executive Budget and provides key Program Measures by Agency or Office. <br>\nThe mission of the Department of Health is to promote healthy behaviors,\nprevent injury and disease, and to assure the safe delivery of quality health\ncare for all people in Pennsylvania.<br>\nTo accomplish this mission, the department works collaboratively with\npublic and private community partners to facilitate the development of an\neffective public health system. The department licenses and regulates a\nvariety of health facilities, and provides outreach, education, prevention and\ntreatment services. Community-based groups receive grants to provide\nessential services to the commonwealth’s citizens including programs for\nwomen and children, nutrition, immunization, diagnosis and treatment of\ncertain blood and communicable diseases, cancer control and prevention.",
+            "attribution" : "Department of Health",
+            "attribution_link" : null,
+            "contact_email" : null,
+            "type" : "dataset",
+            "updatedAt" : "2023-03-22T22:37:44.000Z",
+            "createdAt" : "2020-12-08T18:33:01.000Z",
+            "metadata_updated_at" : "2023-03-22T22:37:42.000Z",
+            "data_updated_at" : "2023-03-22T22:37:44.000Z",
+            "page_views" :
+              {
+                "page_views_last_week" : 11,
+                "page_views_last_month" : 22,
+                "page_views_total" : 625,
+                "page_views_last_week_log" : 3.5849625007211565,
+                "page_views_last_month_log" : 4.523561956057013,
+                "page_views_total_log" : 9.290018846932618
+              },
+            "columns_name" :
+              [
+                "Number of drug overdose deaths",
+                "Number of cases of Gonorrhea (per 100,000 population)",
+                "Number of individuals who test HIV negative referred to Pre-exposure Prophylaxis (PrEP) services",
+                "Rate of mortality disparity between black and white infants (per 1,000 live births)",
+                "Percentage adults with diabetes",
+                "Percentage Kindergarten immunziation rate for measles, mumps, and rubella (MMR) vaccine",
+                "Percentage of teens who smoke",
+                "Event Date Lag (%) for Death Records",
+                "Percentage completion of TB treatment",
+                "Budget Book Budget Year",
+                "Event Date Lag (%) for Birth Records",
+                "Calculated Lag (%) for Birth and Death Records ",
+                "Rate of the mortality disparity between black and white children, ages 1-4 years (per 100,000 children ages 1-4)",
+                "Neonatal abstinence syndrome (per 1,000 births)",
+                "Percentage inititation of TB treatment",
+                "Number of cases of primary and secondary Syphilis (per 100,000 population)",
+                "Number of cases of Chlamydia (per 100,000 population)",
+                "Percentage children <72 months with BLL >5ug/dl",
+                "Fiscal Year",
+                "Rate of maternal mortality disparity between black and white person (per 100,000 live births)",
+                "Percentage of newly HIV diagnosed individuals linked to care within 30 days",
+                "Percentage of treatment completion of latent tuberculosis infection (LTBI) for immigrants and refugees",
+                "Percentage of treatment inititation of latent tuberculosis infection (LTBI) for immigrants and refugees",
+                "Percentage of obese adults (Body Mass Index >30)",
+                "Percentage of school districts with required school nurse to student ratio",
+                "Percentage teens who vape",
+                "Percentage of children <72 months screened for lead",
+                "Percentage of adults (age 18+) who vape",
+                "Percentage of adults (age 18+) who smoke"
+              ],
+            "columns_field_name" :
+              [
+                "number_of_drug_related",
+                "number_of_cases_of_gonorrhea",
+                "number_of_individuals_who",
+                "rate_of_mortality_disparity",
+                "percentage_adults_with",
+                "percentage_kindergarten",
+                "percentage_of_teens_who_smoke",
+                "event_date_lag_for_death",
+                "percentage_completion_of",
+                "year_budget_finalized",
+                "event_date_lag_for_birth",
+                "calculated_lag_for_birth",
+                "rate_of_the_mortality",
+                "neonatal_abstinence_syndrome",
+                "percentage_inititation_of",
+                "number_of_cases_of_primary",
+                "number_of_cases_of_chlamydia",
+                "percentage_children_72_months",
+                "fiscal_year",
+                "rate_of_maternal_mortality",
+                "number_of_newly_hiv_diagnose",
+                "percentage_of_completion",
+                "percentage_of_inititation",
+                "percentage_of_obese_adults",
+                "percentage_of_school_districts",
+                "percentage_teens_who_vape",
+                "percentage_of_children_72",
+                "percentage_of_adults_age_1",
+                "percentage_of_adults_age"
+              ],
+            "columns_datatype" :
+              [
+                "Number",
+                "Number",
+                "Number",
+                "Number",
+                "Number",
+                "Number",
+                "Number",
+                "Number",
+                "Number",
+                "Text",
+                "Number",
+                "Number",
+                "Number",
+                "Number",
+                "Number",
+                "Number",
+                "Number",
+                "Number",
+                "Text",
+                "Number",
+                "Number",
+                "Number",
+                "Number",
+                "Number",
+                "Number",
+                "Number",
+                "Number",
+                "Number",
+                "Number"
+              ],
+            "columns_description" :
+              [
+                "Drug overdose deaths include overdoses from illicit, prescription or over-the-counter drugs, excluding alcohol-only related overdoses, where the manner of death was “Accidental” or “Undetermined.” Counts/rates do not include “Homicides” or “Suicides.”",
+                "This measure reflects the total number of reported cases of gonorrhea per 100,000 individuals in PA NEDSS.",
+                "The number of individuals who tested HIV negative at publicly funded testing locations and were referred to pre-exposure prophylaxis (PrEP) services measurement is determined by data from EvaluationWeb, a Centers for Disease Control and Prevention sponsored database and the Centers for Disease Detection laboratory data entry system. ",
+                "This rate is measuring the death of a child within the first year of life and the disparity is calculated by subtracting the rates for Black and White children to identify the value between each data point. Data comes from the National Vital Statistics System.",
+                "The percentage of adults with diabetes in Pennsylvania is being measured.",
+                "The rate of kindergarten students vaccinated against MMR is being measured.",
+                "The percentage of teenagers who are current smokers in Pennsylvania is being measured.",
+                "The lag time is being measured for each death record based on the date of death and the date of data transmittal to the CDC-National Center for Health Statistics (NCHS). Note: the higher rate equals better performance. ",
+                "For patients with newly diagnosed TB disease for whom 12 months or less of treatment is indicated, increase the proportion who complete treatment within 12 months.",
+                "This is the State Fiscal Year when the program measure numbers in this row were submitted for the Governor's Executive Budget Book.",
+                "The lag time is being measured for each birth record based on the date of birth and the date of data transmittal to the CDC-National Center for Health Statistics (NCHS). Note: the higher rate equals better performance. ",
+                "The calculated lag time is measured for each record (birth and death) based on the date of registration with the Department’s Vital Events Registry as compared to the date of data transmittal to the CDC-National Center for Health Statistics (NCHS). Note: the higher rate equals better performance. ",
+                "This rate is measuring the death of a child ages 1-4 years old. The disparity is calculated by subtracting the rates for Black and White children aged 1-4 years to identify the value between each data point. Data comes from the National Vital Statistics System.",
+                "The number of neonatal abstinence syndrome (NAS) cases reported to the state by birthing facilities and pediatric hospitals are newborns born to Pennsylvania residents or residing in state after birth that  exhibiting symptoms of withdrawal due to prenatal opioid, barbiturate, or benzodiazepine exposure. Prior to 2020, the definition for cases did not include benzodiazepines or barbiturates.",
+                "For TB patients with positive acidfast bacillus (AFB) sputum-smear results, increase the proportion who initiated treatment within 7 days of specimen collection.",
+                "This measure reflects the total number of reported cases of Primary and Secondary (P&S) Syphilis per 100,000 individuals in PA NEDSS.",
+                "This measure reflects the total number of reported cases of chlamydia per 100,000 individuals in PA NEDSS.",
+                "The percentage of children tested under age 6 with a confirmed elevated blood lead level (EBLL) greater than or equal to 5 μg/dL, defined by the Centers for Disease Control and Prevention as a venous BLL greater than or equal to 5 μg/dL, or two capillary BLLs greater than or equal to 5 μg/dL within 84 days of each other is being measured.",
+                "This is the fiscal year for which the program measure values in this row are applicable.  Fiscal Years 2020-21 and 2021-22 are estimated amounts based on agency projections.",
+                "This rate is measuring the pregnancy-related deaths (death while pregnant or within 1 year of its end, regardless of outcome, duration or site of pregnancy–from any cause related to or aggravated by pregnancy or its management; not from accidental/incidental causes) and the disparity is calculated by subtracting the rates for Black and White maternal deaths to identify the value between each data point. Data comes from the National Vital Statistics System and the Pregnancy Mortality Surveillance System from the Centers for Disease Control and Prevention, which utilizes Department of Health death certificates for all women who died during pregnancy or within 1 year of pregnancy and links to live births or fetal death certificates.",
+                "The Centers for Disease Control and Prevention defines linkage to care measure as the percentage of people receiving a diagnosis of HIV in a given calendar year who had one or more documented CD4 or viral load tests within 30 days (one month) of diagnosis. For this measure, the denominator is persons receiving a diagnosis of HIV in a measurement year and the numerator is the number of persons who were linked to care within 30 days (one month). ",
+                "For immigrants and refugees with abnormal chest x-rays read overseas as consistent with TB who are diagnosed with LTBI or have radiographic findings consistent with prior pulmonary TB on the basis of examination in the U.S., and who have started on treatment, increase the proportion who complete treatment.",
+                "For immigrants and refugees with abnormal chest x-rays read overseas as consistent with TB who are diagnosed with LTBI or have radiographic findings consistent with prior pulmonary TB on the basis of examination in the U.S., for whom treatment was recommended, increase the proprortion who start treatment.",
+                "The percentage of adults with obesity (Body Mass Index >30) in Pennsylvania is being measured.",
+                "The percentage of schools that are at or above the 1500:1 ratio of students to school nurses required by Pennsylvania law is being measured.",
+                "The percentage of teenagers who are current users of electronic cigarettes is being measured.",
+                "The percentage of children under age 6 who receive at least one blood lead level (BLL) screening (venous or capillary) during the calendar year is being measured",
+                "The percentage of adults who are current users of electronic cigarettes in Pennsylvania is being measured.",
+                "The percentage of adults who are current smokers in Pennsylvania is being measured."
+              ],
+            "columns_format" :
+              [
+                {},
+                { "precision" : "1" },
+                {},
+                { "precision" : "1" },
+                { "precisionStyle" : "percentage", "percentScale" : "1" },
+                { "precisionStyle" : "percentage", "percentScale" : "1" },
+                { "precisionStyle" : "percentage", "percentScale" : "1" },
+                {
+                  "precisionStyle" : "percentage",
+                  "percentScale" : "1",
+                  "precision" : "0"
+                },
+                { "precisionStyle" : "percentage", "percentScale" : "1" },
+                {},
+                {
+                  "precisionStyle" : "percentage",
+                  "percentScale" : "1",
+                  "precision" : "0"
+                },
+                {
+                  "precisionStyle" : "percentage",
+                  "percentScale" : "1",
+                  "precision" : "0"
+                },
+                { "precision" : "1" },
+                { "precision" : "1" },
+                { "precisionStyle" : "percentage", "percentScale" : "1" },
+                { "precision" : "1" },
+                { "precision" : "1" },
+                { "precisionStyle" : "percentage", "percentScale" : "1" },
+                {},
+                { "precision" : "1" },
+                {
+                  "precisionStyle" : "percentage",
+                  "percentScale" : "1",
+                  "precision" : "0"
+                },
+                {
+                  "precisionStyle" : "percentage",
+                  "percentScale" : "1",
+                  "align" : "left"
+                },
+                {
+                  "precisionStyle" : "percentage",
+                  "percentScale" : "1",
+                  "precision" : "0"
+                },
+                { "precisionStyle" : "percentage", "percentScale" : "1" },
+                { "precisionStyle" : "percentage", "percentScale" : "1" },
+                { "precisionStyle" : "percentage", "percentScale" : "1" },
+                { "precisionStyle" : "percentage", "percentScale" : "1" },
+                { "precisionStyle" : "percentage", "percentScale" : "1" },
+                { "precisionStyle" : "percentage", "percentScale" : "1" }
+              ],
+            "download_count" : 178,
+            "provenance" : "official",
+            "lens_view_type" : "tabular",
+            "lens_display_type" : "table",
+            "locked" : false,
+            "backend" : "nbe",
+            "blob_mime_type" : null,
+            "hide_from_data_json" : false,
+            "publication_date" : "2021-02-16T19:58:39.000Z"
+          },
+        "classification" :
+          {
+            "categories" : [ "health", "infrastructure", "demographics" ],
+            "tags" : [],
+            "domain_category" : "Governor's Executive Budget Program Measures",
+            "domain_tags" :
+              [
+                "budget",
+                "school",
+                "smoke",
+                "tb",
+                "tuberculosis",
+                "vape",
+                "obesity",
+                "measure",
+                "lead",
+                "immunity",
+                "health",
+                "diabetes",
+                "governor",
+                "program",
+                "death",
+                "children"
+              ],
+            "domain_metadata" :
+              [
+                {
+                  "key" : "Data-Management_Business-Owner",
+                  "value" : "Office of Performance through Excellence"
+                },
+                {
+                  "key" : "Data-Management_Update-Frequency",
+                  "value" : "Annually"
+                }
+              ]
+          },
+        "metadata" :
+          {
+            "domain" : "data.pa.gov",
+            "license" : "Public Domain U.S. Government"
+          },
+        "permalink" : "https://data.pa.gov/d/pqba-6idx",
+        "link" : "https://data.pa.gov/Governor-s-Executive-Budget-Program-Measures/Governor-s-Executive-Budget-Program-Measures-SFY-2/pqba-6idx",
+        "owner" :
+          {
+            "id" : "6jh9-ydjy",
+            "user_type" : "interactive",
+            "display_name" : "Jere Matthews"
+          },
+        "creator" :
+          {
+            "id" : "6jh9-ydjy",
+            "user_type" : "interactive",
+            "display_name" : "Jere Matthews"
+          }
+      }
+    ],
+  "resultSetSize" : 3,
+  "timings" : { "serviceMillis" : 22, "searchMillis" : [ 4, 7 ] },
+  "warnings" : []
+}

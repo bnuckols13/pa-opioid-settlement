@@ -1,0 +1,69 @@
+<!doctype html><html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PA Opioid Settlement Spending — Investigation Index</title>
+<link rel="stylesheet" href="assets/style.css">
+</head><body><div class="wrap">
+<nav class="side">
+  <div class="brand">PA Opioid Settlement<br>Spending</div>
+  <div class="note" style="margin-top:.4rem">Open the Books investigation</div>
+  <h2>Documents</h2>
+  <a href="index.html">Index &amp; overview</a>
+  <a href="one-pager.html">One-pager</a>
+  <a href="findings.html">Full findings</a>
+  <a href="methodology.html">Methodology</a>
+  <a href="archive.html">Source archive</a>
+  <h2>Data (CSV)</h2>
+  <a href="../02-data/checkbook.csv">checkbook.csv</a>
+  <a href="../02-data/entities_enriched.csv">entities_enriched.csv</a>
+  <a href="../02-data/distributions.csv">distributions.csv</a>
+  <a href="../04-analysis/donor_match_evidence.csv">donor_match_evidence.csv</a>
+</nav>
+<main>
+<h1>Pennsylvania Opioid-Settlement Spending</h1>
+<div class="doc-meta">
+  <span><b>Investigation:</b> recipient-level "checkbook" + accountability plays</span>
+  <span><b>Generated:</b> 2026-06-17</span>
+  <span><b>Version:</b> 1.0 handoff</span>
+  <span><b>Protocol:</b> Trustless Journalism (archived + SHA-256)</span>
+</div>
+
+<p class="lede">A nurse in a county prison hands out buprenorphine paid for by a settlement against the companies that flooded the same county with pills. Pennsylvania has moved $404 million to its counties to do that work, and spent $84 million of it. This investigation traces every spent dollar to a named recipient, then asks who the recipients are, who they pay, and who pays the officials who approve them.</p>
+
+<h2>What this is</h2>
+<p>A single auditable ledger of Pennsylvania opioid-remediation programs pulled from the Trust's ArcGIS feature service, joined to the money-in distributions, to IRS 990 financials, to federal grant records, to litigation dockets, and to the PA campaign-finance record. Built under the Trustless Journalism Protocol: every external source is archived to disk and fixed with a SHA-256 hash, every uncertain claim is tagged <code>[UNVERIFIED]</code>, and no figure is asserted that does not trace to a file in <a href="archive.html">the archive</a>.</p>
+
+<h2>Start here</h2>
+<div class="toc">
+<ul>
+<li><a href="one-pager.html"><b>One-pager</b></a> — the seven findings and five numbers on a single page, for an editor.</li>
+<li><a href="findings.html"><b>Full findings</b></a> — ranked findings, the five cross-cutting analyses, Plays 2–4, the hardest-to-refute five, and every deferred step.</li>
+<li><a href="methodology.html"><b>Methodology</b></a> — sources, how each number was computed, the tools, and the limits.</li>
+<li><a href="archive.html"><b>Source archive</b></a> — 129 hashed artifacts with the integrity manifest.</li>
+</ul>
+</div>
+
+<h2>The headline numbers</h2>
+<div class="kpi">
+  <div class="card"><div class="n">$404.3M</div><div class="l">distributed to counties, 2023–2025</div></div>
+  <div class="card"><div class="n">$83.7M</div><div class="l">actually spent (20.7%)</div></div>
+  <div class="card"><div class="n">~$320M</div><div class="l">sitting undeployed</div></div>
+  <div class="card"><div class="n">$27.6M</div><div class="l">to prisons, probation, police</div></div>
+  <div class="card"><div class="n">$15,500</div><div class="l">vendor gifts to its approvers</div></div>
+</div>
+
+<h2>File structure</h2>
+<p>This handoff lives inside the investigation folder. An agent or editor can navigate it by the numbered directories:</p>
+<table>
+<tr><th>folder</th><th>holds</th></tr>
+<tr><td><code>00-handoff/</code></td><td>these HTML documents + stylesheet</td></tr>
+<tr><td><code>01-sources-archive/</code></td><td>immutable hashed source pulls + <code>MANIFEST.md</code> + URL provenance</td></tr>
+<tr><td><code>02-data/</code></td><td>the structured spine: checkbook, distributions, entities (+ enriched)</td></tr>
+<tr><td><code>03-reference/</code></td><td>join-side data: Trust board, county officials, rejected appeals, overdose deaths, vendor principals, donor matches</td></tr>
+<tr><td><code>04-analysis/</code></td><td>computed outputs: by-county, by-org, money-in-vs-out, bucketed programs, donor evidence, federal awards</td></tr>
+<tr><td><code>05-findings/</code></td><td>the findings narrative (markdown source)</td></tr>
+<tr><td><code>06-harness/</code></td><td>reusable query scripts; <code>pipeline/</code> is the unified, idempotent Python pipeline (run <code>run_all.py</code>) that regenerates the whole investigation from source</td></tr>
+</table>
+<p class="note">Root <code>CLAUDE.md</code> orients any future agent session; <code>README.md</code> is the human version. The findings are now produced by a repeatable pipeline (<code>06-harness/pipeline/</code>): canonical entity resolution, statewide federal/litigation/SAM screens, a donor-to-approver self-dealing engine, and MHEES-coded findings — re-runnable as the Trust's dashboard updates.</p>
+
+<footer>PA Opioid-Settlement Spending Investigation · v1.0 · Trustless Journalism Protocol · generated 2026-06-17</footer>
+</main></div></body></html>
